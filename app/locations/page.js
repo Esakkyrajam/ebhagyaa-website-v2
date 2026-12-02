@@ -1,0 +1,8 @@
+import Link from 'next/link';
+import {locationData} from '../location-data';
+export const metadata={
+ title:'Digital Marketing Across South Tamil Nadu',
+ description:'Explore EBHAGYAA digital marketing, content creation, Meta Ads and local SEO services for businesses in Tirunelveli, Thoothukudi, Tenkasi, Nagercoil, Madurai and Virudhunagar.',
+ alternates:{canonical:'https://ebhagyaa.com/locations'}
+};
+export default function LocationsPage(){return <main><section className="local-hero"><p className="eyebrow">EBHAGYAA · SOUTH TAMIL NADU</p><h1>Local understanding.<br/><em>Big business ambition.</em></h1><p>Explore how digital marketing, content creation and local search can support businesses in the towns and cities we serve. Every plan starts with your real customers and goals.</p><Link className="button" href="/contact-us">Discuss your business ↗</Link></section><section className="local-listing"><p className="eyebrow">LOCAL SERVICE AREAS</p><h2>Explore your area</h2><div className="local-cards">{locationData.map(x=><Link href={'/locations/'+x.slug} key={x.slug} className="local-card"><span>{x.region}</span><h3>{x.name}</h3><p>{x.intro}</p><strong>Explore local marketing ↗</strong></Link>)}</div></section><section className="show-bottom"><div><p className="eyebrow">YOUR BUSINESS, YOUR GOALS</p><h2>Start with a conversation.</h2><p>We can discuss whether your location and needs are a suitable fit for our services.</p></div><Link className="button" href="/contact-us">Contact EBHAGYAA ↗</Link></section></main>}
