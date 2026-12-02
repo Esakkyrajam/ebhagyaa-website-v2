@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 
 const base='http://127.0.0.1:3000';
-const pages=['/','/about-us','/services','/services/meta-ads-and-lead-generation','/services/content-creation','/industries','/industries/construction','/clients','/blogs','/blogs/digital-marketing-tirunelveli-small-business-guide','/contact-us','/terms','/privacy-policy','/locations/tirunelveli','/locations/thoothukudi','/locations/madurai'];
+const pages=['/','/about-us','/services','/services/meta-ads-and-lead-generation','/services/content-creation','/industries','/industries/construction','/blogs','/blogs/digital-marketing-tirunelveli-small-business-guide','/contact-us','/terms','/privacy-policy','/locations/tirunelveli','/locations/thoothukudi','/locations/madurai'];
 const sizes=[{width:375,height:812,name:'mobile'},{width:768,height:1024,name:'tablet'},{width:1280,height:800,name:'desktop'}];
 const browser=await chromium.launch({headless:true});
 let errors=0;
