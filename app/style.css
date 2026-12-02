@@ -68,3 +68,45 @@
 @media(max-width:800px){.eh-hero{grid-template-columns:1fr;gap:30px;padding:60px 6%}.eh-hero-visual{min-height:350px}.eh-hero-visual>img{min-height:350px;max-height:460px}.eh-floating{left:15px}.eh-section-head{align-items:start;flex-direction:column;gap:10px}.eh-about-teaser{grid-template-columns:1fr;gap:30px}.eh-services{grid-template-columns:repeat(2,1fr)}.eh-location-list{grid-template-columns:repeat(2,1fr)}.eh-journal-grid{grid-template-columns:1fr}.eh-final-cta{flex-direction:column;align-items:start}}
 @media(max-width:510px){.eh-hero{padding-top:44px}.eh-hero h1{font-size:49px}.eh-actions{gap:15px}.eh-section-intro,.eh-industry-wrap,.eh-about-teaser,.eh-journal{padding-top:54px;padding-bottom:54px}.eh-services,.eh-location-list,.eh-industry-grid{grid-template-columns:1fr}.eh-service{min-height:145px}.eh-service h3{margin:12px 0}.eh-industry-card{height:260px}.eh-final-cta{padding:60px 6%}}
 @media(prefers-reduced-motion:reduce){.eh-service,.eh-industry-card img{transition:none}}
+
+/* EBHAGYAA Services and Industries */
+.show-hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:85px 8%;max-width:none;background:#fff4ed}
+.show-hero-copy h1{font-size:clamp(43px,5.1vw,78px);line-height:1.1;letter-spacing:-.05em;margin:20px 0 22px}
+.show-hero-copy h1 em,.show-intro h2 em,.show-process h2 em,.show-detail-main h2 em{font-style:normal;color:#d55e39}
+.show-hero-copy>p:not(.eyebrow){font-size:18px;color:#665c56;max-width:590px}
+.show-hero-copy .button{margin-top:15px}
+.show-hero-photo{border-radius:20px;overflow:hidden;height:460px;background:#e6d9ce}
+.show-hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.show-intro{padding-top:75px;padding-bottom:12px}
+.show-intro h2,.show-process h2,.show-detail-main h2{font-size:clamp(32px,4vw,56px);letter-spacing:-.04em;line-height:1.15}
+.show-intro>p:not(.eyebrow){max-width:680px;color:#746861}
+.show-grid-section{padding-top:28px;padding-bottom:88px}
+.show-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.show-service-card,.industry-feature-card{border-radius:16px;overflow:hidden;background:white;border:1px solid #eee3db;transition:transform .2s,box-shadow .2s}
+.show-service-card:hover,.industry-feature-card:hover{transform:translateY(-4px);box-shadow:0 12px 35px #38261b13}
+.show-image{height:200px;background:#f0e5db}.show-image img,.industry-feature-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.show-card-body{padding:25px;position:relative}
+.show-service-icon{display:flex;width:58px;height:58px;align-items:center;justify-content:center;background:#fff0e7;color:#c45735;border-radius:14px;margin-top:-57px;margin-bottom:17px;position:relative;box-shadow:0 3px 12px #33333316}
+.show-card-index{font-size:11px;color:#a24b2a;letter-spacing:1.5px;font-weight:700}
+.show-card-body h2,.industry-feature-body h2{font-size:25px;letter-spacing:-.6px;line-height:1.25;margin:14px 0}
+.show-card-body p,.industry-feature-body p{color:#6f635c;line-height:1.75;min-height:65px}
+.show-card-link{color:#b64e2d;font-size:14px;font-weight:700;display:inline-flex;gap:10px;align-items:center;margin-top:9px}
+.show-process{background:#292523;color:#fff;max-width:none;padding:80px 8%}
+.show-process h2{max-width:760px}.show-process .eyebrow{color:#ffa680}
+.show-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:42px}
+.show-step{border-top:1px solid #73665c;padding-top:20px}.show-step>strong{color:#ffad84}.show-step h3{font-size:20px}.show-step p{color:#c8bbb3;font-size:14px}
+.show-bottom{max-width:none;background:#fff3ec;padding:75px 8%;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.show-bottom h2{font-size:clamp(34px,4vw,54px);letter-spacing:-1px;margin:10px 0}.show-bottom p:not(.eyebrow){color:#6e625b;max-width:600px}
+.industry-hero{background:#fbf0e7}
+.industry-card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.industry-feature-photo{height:220px;background:#f0e5db}.industry-feature-body{padding:23px}.industry-feature-body p{min-height:92px;font-size:14px}
+.show-detail-hero h1{font-size:clamp(40px,4.6vw,70px)}
+.show-detail-main{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding-top:90px;padding-bottom:90px}
+.show-detail-main>div>p:not(.eyebrow){color:#6f635e}
+.show-detail-list{margin-top:24px}.show-detail-list>div{display:flex;align-items:start;gap:20px;border-bottom:1px solid #e9dfd8;padding:18px 0}
+.show-detail-list span{font-size:13px;color:#ba512d;font-weight:700;min-width:28px;padding-top:4px}
+.show-detail-list h3{font-size:18px;line-height:1.45;margin:0}
+@media(max-width:1100px){.show-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.industry-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.show-steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.show-hero{grid-template-columns:1fr;padding:55px 6%;gap:32px}.show-hero-photo{height:320px}.show-detail-main{grid-template-columns:1fr;gap:45px}.show-bottom{align-items:start;flex-direction:column}}
+@media(max-width:530px){.show-service-grid,.industry-card-grid,.show-steps{grid-template-columns:1fr}.show-hero-photo{height:250px}.show-card-body p,.industry-feature-body p{min-height:0}.show-intro{padding-top:48px}.show-grid-section{padding-bottom:55px}.show-process,.show-detail-main{padding-top:55px;padding-bottom:55px}.show-bottom{padding:55px 6%}}
+@media(prefers-reduced-motion:reduce){.show-service-card,.industry-feature-card{transition:none}}
