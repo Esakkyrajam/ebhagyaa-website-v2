@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Brand identity design studio illustration</title>
+<desc id="desc">Premium branding moodboard with typography, color swatches, business card and geometric brand elements.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6e4d8"/><stop offset="1" stop-color="#f8f3ef"/></linearGradient>
+ <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8704a"/><stop offset="1" stop-color="#b94d32"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#50362c" flood-opacity=".14"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<circle cx="1050" cy="80" r="280" fill="#f1c8b4" opacity=".4"/>
+<circle cx="145" cy="715" r="280" fill="#ebd6ca" opacity=".5"/>
+<g transform="translate(195 80) rotate(-8 370 320)" filter="url(#shadow)">
+ <rect x="0" y="0" width="730" height="620" rx="22" fill="#fffdfb"/>
+ <rect x="42" y="42" width="646" height="360" rx="10" fill="#292725"/>
+ <path d="M240 202c0-68 55-124 124-124s124 56 124 124-55 124-124 124S240 270 240 202Z" fill="none" stroke="#e8704a" stroke-width="32"/>
+ <path d="m352 210 103-77-27 107-20-32-56 2Z" fill="#fff8f2"/>
+ <text x="55" y="465" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#2b2826">BRAND IDENTITY</text>
+ <text x="55" y="515" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#776b65">Visual language · Typography · Color</text>
+ <g transform="translate(54 545)"><rect width="110" height="35" rx="6" fill="#e8704a"/><rect x="126" width="110" height="35" rx="6" fill="#272625"/><rect x="252" width="110" height="35" rx="6" fill="#f5d8c8"/><rect x="378" width="110" height="35" rx="6" fill="#fff" stroke="#e8e0dc"/></g>
+</g>
+<g filter="url(#shadow)" transform="rotate(9 900 510)">
+ <rect x="775" y="410" width="285" height="178" rx="13" fill="url(#coral)"/>
+ <circle cx="860" cy="493" r="42" fill="none" stroke="#fff" stroke-width="11"/>
+ <path d="m848 493 58-36-16 63-12-25-30-2Z" fill="#fff"/>
+ <rect x="912" y="472" width="112" height="8" rx="4" fill="#fff" opacity=".9"/>
+ <rect x="912" y="490" width="78" height="6" rx="3" fill="#fff" opacity=".5"/>
+</g>
+<g transform="translate(775 645)" font-family="Arial,Helvetica,sans-serif" font-weight="700" fill="#7a5549"><text font-size="24" letter-spacing="3">DESIGN THAT</text><text y="34" font-size="24" letter-spacing="3">STANDS OUT.</text></g>
+</svg>
