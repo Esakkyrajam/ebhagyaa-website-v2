@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import {services,industries,locations,slug} from './data';
 import {articles} from './blog-data';
+export const metadata={title:'Digital Marketing & Content Creation in Tirunelveli | EBHAGYAA',description:'EBHAGYAA provides digital marketing, Meta Ads, content creation, branding, websites and local SEO for businesses across South Tamil Nadu.',alternates:{canonical:'https://ebhagyaa.com/'}};
 const photos={
  hero:'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85',
  store:'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80',
@@ -22,7 +23,7 @@ const paths={
  arrow:<><path d="M5 12h14m-6-6 6 6-6 6"/></>
 };
 function Icon({name,size=26}){return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]||paths.zap}</svg>}
-const serviceIcons=['target','chart','palette','palette','video','monitor','search','globe','message','layers'];
+const serviceIcons=['target','chart','palette','palette','video','monitor','search','globe','message','layers','video'];
 const featured=[{title:'Retail & Local Shops',photo:photos.store},{title:'Construction & Property',photo:photos.property},{title:'Food & Restaurants',photo:photos.restaurant},{title:'Automobile & EV',photo:photos.transport}];
 export default function Home(){return <main>
 <section className="eh-hero"><div className="eh-hero-copy"><p className="eyebrow">TIRUNELVELI · SOUTH TAMIL NADU</p><h1>Make your brand <em>impossible to ignore.</em></h1><p>Smart digital marketing, compelling content and stronger online visibility for businesses ready to grow.</p><div className="eh-actions"><Link className="button" href="/contact-us">Let's talk growth <Icon name="arrow" size={18}/></Link><Link className="eh-secondary" href="/services">Explore services <Icon name="arrow" size={17}/></Link></div><p className="eh-tamil" lang="ta">உங்கள் வணிகத்தின் வளர்ச்சிக்கு ஒரு புதிய தொடக்கம்.</p></div><div className="eh-hero-visual"><img src={photos.hero} alt="Business professionals collaborating in a modern workspace, representative imagery" fetchPriority="high"/><div className="eh-floating"><span className="eh-mini-icon"><Icon name="chart" size={22}/></span><div><strong>Digital-first growth</strong><small>Strategy • Creativity • Results</small></div></div></div></section>
