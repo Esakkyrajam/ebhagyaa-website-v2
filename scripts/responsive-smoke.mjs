@@ -22,7 +22,7 @@ try{
     description:document.querySelector('meta[name="description"]')?.getAttribute('content')||null,
     schema:document.querySelectorAll('script[type="application/ld+json"]').length
    }));
-   const expectedCanonical='https://ebhagyaa.com'+(route==='/'?'/':route);
+   const expectedCanonical='https://ebhagyaa.com'+(route==='/'?'':route);
    const requireCanonical=route!=='/clients';
    if(code!==200||result.doc>result.vw+2||result.body>result.vw+2||result.images>0||!result.description||(requireCanonical&&result.canonical!==expectedCanonical)||result.schema===0){
     console.error('FAIL',size.name,route,{code,...result});errors++;
