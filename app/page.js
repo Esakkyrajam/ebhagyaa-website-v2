@@ -1,46 +1,35 @@
 import Link from 'next/link';
 import {services,industries,locations,slug} from './data';
 import {articles} from './blog-data';
-
-const icons={
-'Meta Ads & Lead Generation':'target','Social Media Management':'users','Brand Identity':'sparkles','Graphic Design':'palette',
-'Reels & Video Editing':'play','Website Development':'globe','Local SEO':'map','Google Ads':'trending',
-'WhatsApp Marketing':'chat','Business Automation':'workflow'};
-const paths={
-target:<><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></>,
-users:<><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6m2 10v-2a6 6 0 0 0-3-5"/></>,
-sparkles:<><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></>,
-palette:<><path d="M12 3a9 9 0 1 0 0 18h2a2 2 0 0 0 1.2-3.6 2 2 0 0 1 1.2-3.6H19a3 3 0 0 0 3-3A9 9 0 0 0 12 3Z"/><circle cx="7" cy="10" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="8" r="1"/></>,
-play:<><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4z"/></>,
-globe:<><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 0 0 18M12 3a15 15 0 0 1 0 18"/></>,
-map:<><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></>,
-trending:<><path d="m3 17 6-6 4 4 8-8m-6 0h6v6"/></>,
-chat:<><path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.4L3 20l1.2-4.5A8.5 8.5 0 1 1 20 11.5Z"/></>,
-workflow:<><rect x="2" y="3" width="7" height="6" rx="1"/><rect x="15" y="15" width="7" height="6" rx="1"/><path d="M9 6h6a3 3 0 0 1 3 3v6M6 9v8a2 2 0 0 0 2 2h7"/></>
+const photos={
+ hero:'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85',
+ store:'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80',
+ property:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',
+ restaurant:'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80',
+ transport:'https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=900&q=80'
 };
-function Icon({name}){return <svg className="service-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">{paths[name]||paths.sparkles}</svg>;}
-const images=[
-{title:'Construction',img:'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=720&q=80',desc:'Build trust and connect with serious project enquiries.'},
-{title:'Real Estate',img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=720&q=80',desc:'Help property seekers discover the right listings.'},
-{title:'Retail',img:'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=720&q=80',desc:'Bring nearby customers closer to your store.'},
-{title:'Food & Restaurants',img:'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=720&q=80',desc:'Showcase food experiences and build local demand.'}
-];
+const paths={
+ target:<><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></>,
+ chart:<><path d="M3 3v18h18"/><path d="m7 15 4-4 3 2 5-7"/></>,
+ palette:<><circle cx="12" cy="12" r="9"/><circle cx="7.5" cy="11" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="10" r="1"/><path d="M13 17c0-2 2-2 3-1"/></>,
+ monitor:<><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></>,
+ globe:<><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 6-5 12 0 18M12 3c5 6 5 12 0 18"/></>,
+ video:<><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3"/></>,
+ search:<><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></>,
+ message:<><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.7-4.4a8.5 8.5 0 1 1 15.3-5.1Z"/></>,
+ layers:<><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5M3 18l9 5 9-5"/></>,
+ zap:<><path d="m13 2-9 11h7l-1 9 10-12h-7V2Z"/></>,
+ arrow:<><path d="M5 12h14m-6-6 6 6-6 6"/></>
+};
+function Icon({name,size=26}){return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]||paths.zap}</svg>}
+const serviceIcons=['target','chart','palette','palette','video','monitor','search','globe','message','layers'];
+const featured=[{title:'Retail & Local Shops',photo:photos.store},{title:'Construction & Property',photo:photos.property},{title:'Food & Restaurants',photo:photos.restaurant},{title:'Automobile & EV',photo:photos.transport}];
 export default function Home(){return <main>
-<section className="home-hero">
- <div className="home-hero-inner"><div className="home-hero-copy">
- <span className="home-kicker"><span className="home-kicker-dot"/> DIGITAL GROWTH PARTNER · SOUTH TAMIL NADU</span>
- <h1>Think Big.<br/><span>Grow Big.</span></h1>
- <p className="home-lead">Your business has a story worth sharing. We help you reach the right people through creative branding, smart marketing and meaningful digital experiences.</p>
- <p className="home-tamil" lang="ta">உங்க Business-ஐ அடுத்த Level-க்கு கொண்டு போகலாம்!</p>
- <div className="home-actions"><Link href="/contact-us" className="button">Let's grow your business <span aria-hidden="true">↗</span></Link><Link href="/services" className="home-secondary">Explore our services <span aria-hidden="true">→</span></Link></div>
- <div className="home-location"><span className="home-pin">●</span> Based in Tirunelveli · Serving South Tamil Nadu</div>
- </div>
- <div className="home-hero-photo"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1300&q=85" alt="Professionals working together on a business marketing strategy" fetchPriority="high"/><div className="home-photo-note"><span className="home-note-icon"><Icon name="trending"/></span><div><strong>Creative thinking.</strong><small>Practical business growth.</small></div></div></div></div>
- </section>
- <section className="home-intro"><div><span className="home-label">WHO WE ARE</span><h2>Big ambitions deserve<br/><em>a powerful presence.</em></h2></div><div><p>At EBHAGYAA, we work with ambitious local businesses to create strong brands, engaging content and marketing that connects with real customers.</p><Link className="home-text-link" href="/about-us">Get to know us ↗</Link></div></section>
- <section className="home-services"><div className="home-section-head"><div><span className="home-label">OUR EXPERTISE</span><h2>Everything your business<br/>needs to grow.</h2></div><Link className="home-text-link" href="/services">All services ↗</Link></div><div className="home-service-grid">{services.map((s,i)=><Link className="home-service-card" href={'/services/'+slug(s)} key={s}><span className="home-service-icon"><Icon name={icons[s]}/></span><span className="home-service-number">{String(i+1).padStart(2,'0')}</span><h3>{s}</h3><span className="home-service-arrow" aria-hidden="true">↗</span></Link>)}</div></section>
- <section className="home-industries"><div className="home-section-head"><div><span className="home-label">INDUSTRIES WE SERVE</span><h2>Built for businesses<br/>like yours.</h2></div><p>From neighborhood shops to growing companies, we help brands show up with confidence.</p></div><div className="home-industry-grid">{images.map(item=><article key={item.title} className="home-industry-card"><img src={item.img} alt={item.title+' business environment'} loading="lazy"/><div className="home-industry-overlay"><h3>{item.title}</h3><p>{item.desc}</p></div></article>)}</div><p className="home-more-industries">Also supporting {industries.filter(x=>!images.some(y=>y.title===x)).join(' · ')}.</p></section>
- <section className="home-locations"><div><span className="home-label">LOCAL ROOTS, BIG VISION</span><h2>Rooted in the South.<br/><em>Ready to help you grow.</em></h2><p>We understand the opportunities and challenges of growing a local business in southern Tamil Nadu.</p></div><div className="home-location-grid">{locations.map(s=><Link href={'/locations/'+slug(s)} key={s}><span aria-hidden="true">⌖</span>{s}<span aria-hidden="true">↗</span></Link>)}</div></section>
- <section className="home-insights"><div className="home-section-head"><div><span className="home-label">THE GROWTH HUB</span><h2>Ideas that make<br/>business sense.</h2></div><Link className="home-text-link" href="/blogs">Explore all articles ↗</Link></div><div className="home-insight-grid">{articles.slice(0,3).map(a=><Link className="home-insight-card" href={'/blogs/'+a.slug} key={a.slug}><span className="home-label">{a.category}</span><h3>{a.title}</h3><span className="home-text-link">Read article →</span></Link>)}</div></section>
- <section className="home-final-cta"><div><span className="home-label">START A CONVERSATION</span><h2>Your next chapter<br/>starts here.</h2><p>Tell us what you're building. Let's find a way to grow it together.</p></div><Link className="button" href="/contact-us">Get a free consultation ↗</Link></section>
- </main>;}
+<section className="eh-hero"><div className="eh-hero-copy"><p className="eyebrow">TIRUNELVELI · SOUTH TAMIL NADU</p><h1>Make your brand <em>impossible to ignore.</em></h1><p>Smart digital marketing, compelling content and stronger online visibility for businesses ready to grow.</p><div className="eh-actions"><Link className="button" href="/contact-us">Let's talk growth <Icon name="arrow" size={18}/></Link><Link className="eh-secondary" href="/services">Explore services <Icon name="arrow" size={17}/></Link></div><p className="eh-tamil" lang="ta">உங்கள் வணிகத்தின் வளர்ச்சிக்கு ஒரு புதிய தொடக்கம்.</p></div><div className="eh-hero-visual"><img src={photos.hero} alt="Business professionals collaborating in a modern workspace, representative imagery" fetchPriority="high"/><div className="eh-floating"><span className="eh-mini-icon"><Icon name="chart" size={22}/></span><div><strong>Digital-first growth</strong><small>Strategy • Creativity • Results</small></div></div></div></section>
+<section className="eh-section-intro"><p className="eyebrow">WHAT WE BRING TO THE TABLE</p><h2>Everything your business needs to <em>move forward.</em></h2><p>From the first impression to the next enquiry, our services work together to build a better customer journey.</p><div className="eh-services">{services.map((service,i)=><Link className="eh-service" href={'/services/'+slug(service)} key={service}><span className="eh-service-icon"><Icon name={serviceIcons[i]}/></span><h3>{service}</h3><span className="eh-service-action">Explore service <Icon name="arrow" size={17}/></span></Link>)}</div></section>
+<section className="eh-industry-wrap"><div className="eh-section-head"><div><p className="eyebrow">INDUSTRIES WE UNDERSTAND</p><h2>Built for local businesses.<br/><em>Made for big ambitions.</em></h2></div><p>Practical marketing ideas tailored to the way real businesses attract, convince and serve their customers.</p></div><div className="eh-industry-grid">{featured.map((item,i)=><div className="eh-industry-card" key={item.title}><img src={item.photo} alt={item.title+' representative business photograph'} loading="lazy"/><div className="eh-industry-shade"><span>0{i+1}</span><h3>{item.title}</h3></div></div>)}</div><div className="eh-industry-tags">{industries.map(industry=><span key={industry}>{industry}</span>)}</div></section>
+<section className="eh-about-teaser"><div className="eh-about-art"><div className="eh-about-letter">E<span>↗</span></div><div className="eh-about-caption">THINK BIG. GROW BIG.</div></div><div><p className="eyebrow">MEET EBHAGYAA</p><h2>Small businesses deserve <em>bold thinking.</em></h2><p>We're a Tirunelveli-focused digital marketing agency helping ambitious businesses across South Tamil Nadu build their presence and reach the customers who matter.</p><Link href="/about-us" className="eh-text-link">Get to know us <Icon name="arrow" size={18}/></Link></div></section>
+<section><div className="eh-section-head"><div><p className="eyebrow">LOCAL KNOWLEDGE. BIGGER VISION.</p><h2>Growing across <em>South Tamil Nadu.</em></h2></div><p>Our regional focus starts with Tirunelveli and extends to businesses we can genuinely support.</p></div><div className="eh-location-list">{locations.map(place=><Link key={place} href={'/locations/'+slug(place)}><Icon name="globe" size={19}/>{place}<Icon name="arrow" size={17}/></Link>)}</div></section>
+<section className="eh-journal"><div className="eh-section-head"><div><p className="eyebrow">THE EBHAGYAA GROWTH HUB</p><h2>Insights worth <em>putting to work.</em></h2></div><Link className="eh-text-link" href="/blogs">Explore all articles <Icon name="arrow" size={18}/></Link></div><div className="eh-journal-grid">{articles.slice(0,3).map(article=><Link className="eh-journal-card" key={article.slug} href={'/blogs/'+article.slug}><span>{article.category}</span><h3>{article.title}</h3><p>{article.description}</p><strong>Read article <Icon name="arrow" size={17}/></strong></Link>)}</div></section>
+<section className="eh-final-cta"><div><p className="eyebrow">LET'S CREATE YOUR NEXT CHAPTER</p><h2>Have a business?<br/><em>Let's make it grow.</em></h2><p>Tell us what you're building. We'll help you explore the right next step.</p></div><Link className="button" href="/contact-us">Start a conversation <Icon name="arrow" size={18}/></Link></section>
+</main>}
