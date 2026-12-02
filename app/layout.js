@@ -1,0 +1,3 @@
+import './style.css';
+export const metadata={title:{default:'EBHAGYAA | Digital Marketing Agency in Tirunelveli',template:'%s | EBHAGYAA'},description:'Digital marketing, branding and lead generation for businesses across South Tamil Nadu.'};
+export default function Layout({children}){return <html lang="en"><body><header><a className="brand" href="/">EBHAGYAA<small>THINK BIG. GROW BIG.</small></a><nav>{['About Us','Services','Industries','Clients','Blogs','Contact Us'].map(x=><a key={x} href={'/'+x.toLowerCase().replaceAll(' ','-')}>{x}</a>)}</nav><a className="button" href="/contact-us">Free consultation</a></header>{children}<footer>EBHAGYAA · Tirunelveli, Tamil Nadu <a href="/privacy-policy">Privacy policy</a> <a href="/terms">Terms</a></footer></body></html>}
