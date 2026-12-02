@@ -29,7 +29,7 @@ try{
    if(await toggle.count()===0){console.error('Missing mobile menu',size.name);errors++}
    else {
     await toggle.click();
-    const expanded=await toggle.getAttribute('aria-expanded');
+    const expanded=await page.getByRole('button',{name:'Close navigation'}).getAttribute('aria-expanded');
     const visible=await page.getByRole('navigation',{name:'Main navigation'}).isVisible();
     if(expanded!=='true'||!visible){console.error('Mobile menu did not open',size.name);errors++}
     await page.getByRole('link',{name:'Services',exact:true}).first().click();
