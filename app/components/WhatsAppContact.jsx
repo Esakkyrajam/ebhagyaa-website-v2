@@ -2,7 +2,7 @@
 import {useState} from 'react';
 import {services} from '../data';
 
-const whatsappNumber = (process.env.NEXT_PUBLIC_EBHAGYAA_WHATSAPP_NUMBER || '').replace(/\D/g, '');
+const whatsappNumber = (process.env.NEXT_PUBLIC_EBHAGYAA_WHATSAPP_NUMBER || '917550001275').replace(/\D/g, '');
 const budgets=['Below ₹5,000','₹5,000 – ₹10,000','₹10,000 – ₹20,000','₹20,000 – ₹50,000','Above ₹50,000','Not decided'];
 export default function WhatsAppContact(){
  const [error,setError]=useState('');
