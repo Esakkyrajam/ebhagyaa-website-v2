@@ -8,7 +8,6 @@ const items=[
  {label:'About Us',href:'/about-us'},
  {label:'Services',href:'/services'},
  {label:'Industries',href:'/industries'},
- {label:'Clients',href:'/clients'},
  {label:'Blogs',href:'/blogs'},
  {label:'Contact',href:'/contact-us'}
 ];
