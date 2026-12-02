@@ -110,3 +110,52 @@
 @media(max-width:760px){.show-hero{grid-template-columns:1fr;padding:55px 6%;gap:32px}.show-hero-photo{height:320px}.show-detail-main{grid-template-columns:1fr;gap:45px}.show-bottom{align-items:start;flex-direction:column}}
 @media(max-width:530px){.show-service-grid,.industry-card-grid,.show-steps{grid-template-columns:1fr}.show-hero-photo{height:250px}.show-card-body p,.industry-feature-body p{min-height:0}.show-intro{padding-top:48px}.show-grid-section{padding-bottom:55px}.show-process,.show-detail-main{padding-top:55px;padding-bottom:55px}.show-bottom{padding:55px 6%}}
 @media(prefers-reduced-motion:reduce){.show-service-card,.industry-feature-card{transition:none}}
+
+/* Premium EBHAGYAA contact page */
+.premium-contact-page{background:#fff}
+.premium-contact-hero{max-width:none;padding:86px 8% 92px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,0.95fr);gap:7%;align-items:start;background:linear-gradient(135deg,#fff6f0 0%,#fff 58%)}
+.contact-eyebrow{display:flex;gap:10px;align-items:center;color:#a7472a;letter-spacing:1.7px;font-size:12px;font-weight:800}
+.contact-eyebrow>span{display:inline-block;width:9px;height:9px;border-radius:50%;background:#e8704a}
+.premium-contact-intro h1{font-size:clamp(42px,5.1vw,76px);line-height:1.07;letter-spacing:-.055em;margin:24px 0 24px;max-width:680px}
+.premium-contact-intro h1 em{color:#d65d39;font-style:normal}
+.contact-lead{color:#605b56;font-size:18px;line-height:1.85;max-width:570px}
+.contact-image-frame{height:275px;position:relative;border-radius:18px;overflow:hidden;margin-top:34px;background:#ead1c3}
+.contact-image-frame>img{display:block;width:100%;height:100%;object-fit:cover}
+.contact-image-label{position:absolute;bottom:15px;left:16px;background:#fff;color:#bd4e2e;padding:12px 17px;display:flex;gap:11px;align-items:center;border-radius:11px;box-shadow:0 9px 20px #0002;font-size:12px;line-height:1.35;font-weight:900;letter-spacing:.5px}
+.contact-info-grid{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-info-card{display:flex;gap:13px;align-items:flex-start;padding:17px 10px}
+.contact-info-icon{color:#bd512f;background:#ffece0;border-radius:12px;min-width:45px;height:45px;display:flex;align-items:center;justify-content:center}
+.contact-info-card small{display:block;color:#a14b30;font-size:10px;letter-spacing:1.3px;font-weight:800}
+.contact-info-card strong,.contact-info-card a{display:block;font-size:17px;font-weight:800;line-height:1.5}
+.contact-info-card a:hover{text-decoration:underline}
+.contact-info-card div>span{display:block;color:#726b65;font-size:12px;margin-top:3px}
+.premium-contact-form-wrap{background:white;box-shadow:0 25px 80px #40241713;border:1px solid #f0e3db;border-radius:22px;overflow:hidden}
+.premium-contact-form{padding:38px 39px 32px}
+.contact-form-kicker{display:block;color:#bd512f;letter-spacing:1.6px;font-size:11px;font-weight:800}
+.premium-contact-form-header h2{font-size:clamp(30px,3.2vw,44px);letter-spacing:-.045em;line-height:1.18;margin:14px 0 12px}
+.premium-contact-form-header p{color:#736962;margin:0 0 28px;font-size:14px;line-height:1.7}
+.premium-contact-fields{display:flex;flex-direction:column}
+.premium-contact-fields label{font-size:13px;font-weight:800;color:#2d2b29;margin-bottom:8px}
+.premium-contact-fields label span{color:#cb5735}
+.premium-contact-fields label small{font-weight:400;color:#81776f}
+.premium-contact-fields input,.premium-contact-fields select,.premium-contact-fields textarea{display:block;width:100%;border:1px solid #e4ddd8;background:#fdfbf9;border-radius:10px;padding:13px 15px;color:#282522;font:inherit;font-size:14px;margin-bottom:21px;transition:border-color .2s,box-shadow .2s;outline-offset:2px}
+.premium-contact-fields input:focus,.premium-contact-fields select:focus,.premium-contact-fields textarea:focus{border-color:#d55e39;box-shadow:0 0 0 3px #e8704a20;outline:none}
+.premium-contact-fields textarea{resize:vertical;min-height:96px}
+.premium-contact-submit{display:flex;align-items:center;justify-content:space-between;width:100%;background:#e8704a;color:#201f1c;border:none;border-radius:10px;padding:17px 19px;font:inherit;font-weight:800;cursor:pointer;transition:background .2s,transform .2s}
+.premium-contact-submit:hover{background:#f08763;transform:translateY(-1px)}
+.premium-contact-submit span{font-size:21px}
+.premium-contact-disclaimer{color:#746a63;font-size:12px;line-height:1.6;margin:16px 0 0}
+.contact-form-error{color:#a32424;font-weight:700;font-size:13px;margin:0 0 14px}
+.contact-footer-strip{max-width:none;padding:36px 8%;background:#292623;color:white;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.contact-footer-strip>div{display:grid;grid-template-columns:42px 1fr;gap:3px 8px}
+.contact-footer-strip>div>span{grid-row:1/3;color:#f29971;font-size:20px;font-weight:800}
+.contact-footer-strip strong{font-size:16px}
+.contact-footer-strip small{color:#cbbfb7}
+.contact-faq-strip{display:flex;justify-content:space-between;align-items:center;gap:35px;padding-top:75px;padding-bottom:75px}
+.contact-faq-strip h2{font-size:clamp(30px,3.5vw,48px);line-height:1.2;margin:10px 0}
+.contact-faq-strip p:not(.eyebrow){color:#72665f}
+.contact-faq-actions{display:flex;flex-direction:column;gap:12px;min-width:240px}
+.contact-faq-actions a{display:flex;align-items:center;justify-content:space-between;border:1px solid #e5d8cf;border-radius:10px;padding:14px 19px;font-weight:700;color:#ae482a}
+@media(max-width:1000px){.premium-contact-hero{grid-template-columns:1fr;gap:42px}.premium-contact-intro h1{max-width:780px}.premium-contact-form-wrap{max-width:760px;width:100%}.contact-image-frame{max-width:740px}}
+@media(max-width:650px){.premium-contact-hero{padding:52px 6% 62px}.premium-contact-intro h1{font-size:44px}.contact-lead{font-size:16px}.contact-image-frame{height:220px}.contact-info-grid{grid-template-columns:1fr;gap:2px}.premium-contact-form{padding:27px 21px}.contact-footer-strip{grid-template-columns:1fr;gap:22px;padding:34px 7%}.contact-faq-strip{display:block;padding-top:55px;padding-bottom:55px}.contact-faq-actions{margin-top:26px;min-width:0}}
+@media(prefers-reduced-motion:reduce){.premium-contact-fields input,.premium-contact-fields select,.premium-contact-fields textarea,.premium-contact-submit{transition:none}}
