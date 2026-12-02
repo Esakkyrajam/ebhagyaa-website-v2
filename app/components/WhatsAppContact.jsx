@@ -2,37 +2,42 @@
 import {useState} from 'react';
 import {services} from '../data';
 
-const whatsappNumber = (process.env.NEXT_PUBLIC_EBHAGYAA_WHATSAPP_NUMBER || '917550001275').replace(/\D/g, '');
-const budgets=['Below ₹5,000','₹5,000 – ₹10,000','₹10,000 – ₹20,000','₹20,000 – ₹50,000','Above ₹50,000','Not decided'];
+const phone = (process.env.NEXT_PUBLIC_EBHAGYAA_WHATSAPP_NUMBER || '917550001275').replace(/\D/g,'');
 export default function WhatsAppContact(){
- const [error,setError]=useState('');
- function submit(event){
+ const [error,setError] = useState('');
+ function handleSubmit(event){
   event.preventDefault();
-  const data=new FormData(event.currentTarget);
-  if(!/^\d{10,15}$/.test(whatsappNumber)){
-   setError('WhatsApp contact number is not configured yet. Please contact EBHAGYAA directly.');
-   return;
-  }
-  const val=k=>String(data.get(k)||'').trim();
-  const msg=['Hello EBHAGYAA! 👋','I would like to discuss digital marketing for my business.','',
-   'Name: '+val('name'),'Business: '+val('business'),'Location: '+val('location'),
-   'Service: '+val('service'),'Monthly Budget: '+val('budget'),
-   'Message: '+(val('message')||'Please contact me.'),'','Sent from ebhagyaa.com'];
-  const url='https://wa.me/'+whatsappNumber+'?text='+encodeURIComponent(msg.join('\n'));
-  window.location.assign(url);
+  setError('');
+  if(!/^\d{10,15}$/.test(phone)){setError('WhatsApp is temporarily unavailable. Please call +91 75500 01275.');return;}
+  const fields=new FormData(event.currentTarget);
+  const read=k=>String(fields.get(k)||'').trim();
+  const message=[
+   'Hello EBHAGYAA! 👋',
+   'I would like to discuss digital marketing for my business.',
+   '',
+   'Name: '+read('name'),
+   'Business: '+read('business'),
+   'Service: '+read('service'),
+   ...(read('message')?['Message: '+read('message')]:[]),
+   '',
+   'Enquiry via EBHAGYAA website'
+  ].join('\n');
+  window.location.assign('https://wa.me/'+phone+'?text='+encodeURIComponent(message));
  }
- return <form className="contact-form" onSubmit={submit}>
- <p>Fill in the details below. Clicking the button opens WhatsApp with your enquiry ready to send. Nothing is saved to a database.</p>
- <div className="form-grid">
-  <label>Your Name *<input name="name" required maxLength={100} autoComplete="name" placeholder="Your full name"/></label>
-  <label>Business Name *<input name="business" required maxLength={120} placeholder="Your business name"/></label>
-  <label>Business Location *<input name="location" required maxLength={120} placeholder="Tirunelveli, Thoothukudi..."/></label>
-  <label>Required Service *<select name="service" required defaultValue=""><option value="" disabled>Select a service</option>{services.map(s=><option key={s}>{s}</option>)}<option>Not sure / Multiple services</option></select></label>
-  <label>Monthly Marketing Budget *<select name="budget" required defaultValue=""><option value="" disabled>Select your budget</option>{budgets.map(s=><option key={s}>{s}</option>)}</select></label>
-  <label>Additional Details<textarea name="message" rows={4} maxLength={1000} placeholder="Tell us what you need"/></label>
- </div>
- {error&&<p className="form-error" role="alert">{error}</p>}
- <button className="button" type="submit">Continue to WhatsApp →</button>
- <p className="form-note">WhatsApp opens with the message; you must tap Send to submit it. WhatsApp handles the message according to its privacy policies.</p>
+ return <form className="premium-contact-form" onSubmit={handleSubmit}>
+  <div className="premium-contact-form-header"><span className="contact-form-kicker">YOUR NEXT STEP STARTS HERE</span><h2>Tell us a little<br/>about your business.</h2><p>Just a few details and we'll take the conversation to WhatsApp.</p></div>
+  <div className="premium-contact-fields">
+   <label htmlFor="contact-name">Your name <span>*</span></label>
+   <input id="contact-name" name="name" type="text" autoComplete="name" maxLength={100} placeholder="How should we call you?" required/>
+   <label htmlFor="contact-business">Business name <span>*</span></label>
+   <input id="contact-business" name="business" type="text" maxLength={120} placeholder="Your business / brand name" required/>
+   <label htmlFor="contact-service">What can we help with? <span>*</span></label>
+   <select id="contact-service" name="service" required defaultValue=""><option value="" disabled>Choose a service</option>{services.map(s=><option key={s} value={s}>{s}</option>)}<option value="Not sure yet">Not sure yet — let's discuss</option></select>
+   <label htmlFor="contact-message">Anything else? <small>(optional)</small></label>
+   <textarea id="contact-message" name="message" maxLength={750} rows={3} placeholder="Share your goal in a sentence or two..."/>
+  </div>
+  {error&&<p className="contact-form-error" role="alert">{error}</p>}
+  <button type="submit" className="premium-contact-submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button>
+  <p className="premium-contact-disclaimer">WhatsApp opens with your enquiry ready to send. Please tap <strong>Send</strong> there to contact us. No database is used.</p>
  </form>;
 }
