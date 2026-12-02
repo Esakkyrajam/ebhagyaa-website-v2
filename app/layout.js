@@ -6,7 +6,6 @@ export const metadata={
  title:{default:'EBHAGYAA | Digital Marketing Agency in Tirunelveli',template:'%s | EBHAGYAA'},
  description:'EBHAGYAA offers digital marketing, content creation, Meta Ads, branding, SEO and website development for businesses in Tirunelveli and South Tamil Nadu.',
  metadataBase:new URL('https://ebhagyaa.com'),
- alternates:{canonical:'/'},
  openGraph:{siteName:'EBHAGYAA',type:'website',locale:'en_IN',title:'EBHAGYAA | Digital Marketing & Content Creation in Tirunelveli',description:'Creative content, Meta Ads, SEO and digital marketing for businesses in South Tamil Nadu.',url:'https://ebhagyaa.com'},
  robots:{index:true,follow:true}
 };
