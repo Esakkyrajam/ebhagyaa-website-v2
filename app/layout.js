@@ -1,4 +1,5 @@
 import './style.css';
+import './brand-social.css';
 import './social-links.css';
 import SiteHeader from './components/SiteHeader';
 import OrganizationSchema from './components/OrganizationSchema';
