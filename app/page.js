@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import {services,industries,locations,slug} from './data';
 import {articles} from './blog-data';
-export const metadata={title:{absolute:'EBHAGYAA – Digital Marketing Agency in Tirunelveli'},description:'EBHAGYAA provides digital marketing, Meta Ads, content creation, branding, websites and local SEO for businesses across South Tamil Nadu.',alternates:{canonical:'https://ebhagyaa.com/'}};
+export const metadata={title:{absolute:'EBHAGYAA – Digital Marketing Agency in Tirunelveli'},description:'EBHAGYAA provides digital marketing, Meta Ads, content creation, branding, websites and local SEO for businesses in Tirunelveli and across South Tamil Nadu.',alternates:{canonical:'https://ebhagyaa.com/'}};
 const photos={
  hero:'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85',
  store:'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80',
