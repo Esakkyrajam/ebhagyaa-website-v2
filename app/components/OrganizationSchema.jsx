@@ -7,7 +7,7 @@ export default function OrganizationSchema(){
   alternateName:['ebhagyaa','E Bhagyaa','EBHAGYAA Digital Marketing'],
   logo:'https://i.pinimg.com/736x/ef/6d/06/ef6d06ce7a0d5a439a5226fb5717c613.jpg',
   image:'https://i.pinimg.com/736x/ef/6d/06/ef6d06ce7a0d5a439a5226fb5717c613.jpg',
-  sameAs:['https://www.facebook.com/ebhagyaa','https://www.instagram.com/ebhagyaa','https://www.youtube.com/@ebhagyaa'],
+  sameAs:['https://www.facebook.com/ebhagyaa/','https://www.instagram.com/ebhagyaa','https://www.youtube.com/@Ebhagyaa'],
   url:'https://ebhagyaa.com',
   slogan:'THINK BIG. GROW BIG.',
   description:'Digital marketing and creative services for businesses in Tirunelveli and South Tamil Nadu.',

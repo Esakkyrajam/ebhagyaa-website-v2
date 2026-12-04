@@ -2,7 +2,7 @@ import Link from 'next/link';
 import WhatsAppContact from '../components/WhatsAppContact';
 
 export const metadata={
- title:'Contact EBHAGYAA | Digital Marketing Consultation in Tirunelveli',
+ title:'Digital Marketing Consultation in Tirunelveli',
  description:'Talk to EBHAGYAA about Meta Ads, social media marketing, branding, websites and SEO. Send a quick WhatsApp enquiry to our Tirunelveli digital marketing team.',
  alternates:{canonical:'https://ebhagyaa.com/contact-us'}
 };
